@@ -1,0 +1,19 @@
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Backend local/runtime files
+backend/**/__pycache__/
+backend/**/*.py[cod]
+backend/db.sqlite3
+
+# Environment files
+.env
+*.env
+frontend/.env
+backend/.env
+
+# OS/editor files
+.DS_Store
+Thumbs.db
